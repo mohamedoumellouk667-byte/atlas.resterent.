@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 20% 96%;
+    --foreground: 30 30% 15%;
+    --card: 30 25% 98%;
+    --card-foreground: 30 30% 15%;
+    --popover: 30 25% 98%;
+    --popover-foreground: 30 30% 15%;
+    --primary: 145 35% 28%;
+    --primary-foreground: 30 20% 96%;
+    --secondary: 30 40% 85%;
+    --secondary-foreground: 30 30% 15%;
+    --muted: 30 20% 90%;
+    --muted-foreground: 30 15% 45%;
+    --accent: 42 75% 50%;
+    --accent-foreground: 30 30% 15%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 25% 85%;
+    --input: 30 25% 85%;
+    --ring: 145 35% 28%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    --moroccan-brown: 25 45% 25%;
+    --moroccan-green: 145 35% 28%;
+    --moroccan-gold: 42 75% 50%;
+  }
+
+  .dark {
+    --background: 30 25% 10%;
+    --foreground: 30 15% 92%;
+    --card: 30 20% 14%;
+    --card-foreground: 30 15% 92%;
+    --popover: 30 20% 14%;
+    --popover-foreground: 30 15% 92%;
+    --primary: 145 40% 45%;
+    --primary-foreground: 30 25% 10%;
+    --secondary: 30 25% 20%;
+    --secondary-foreground: 30 15% 92%;
+    --muted: 30 20% 18%;
+    --muted-foreground: 30 15% 60%;
+    --accent: 42 75% 55%;
+    --accent-foreground: 30 25% 10%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 20% 22%;
+    --input: 30 20% 22%;
+    --ring: 145 40% 45%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Poppins', sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  .font-arabic {
+    font-family: 'Amiri', serif;
+    direction: rtl;
+  }
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .moroccan-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30L30 0z' fill='none' stroke='%23d4a853' stroke-opacity='0.1' stroke-width='1'/%3E%3C/svg%3E");
+  }
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 md:px-8;
+  }
+  .section-padding {
+    @apply py-16 md:py-24 px-4 md:px-8;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-primary-foreground px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-all duration-300;
+  }
+  .btn-accent {
+    @apply bg-accent text-accent-foreground px-6 py-3 rounded-lg font-medium hover:bg-accent/90 transition-all duration-300;
+  }
+  .card-hover {
+    @apply bg-card rounded-xl shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 overflow-hidden;
+  }
+}
